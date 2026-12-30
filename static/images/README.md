@@ -28,7 +28,7 @@ jsDelivr caches the `@main` branch for up to about 12 hours, so a change pushed 
 
 - `icons/` — section badges and the generic course anchor
 - `emoji/` — small icons used in the lessons (faces, devices, actions, arrows, and editor buttons)
-- `emoji/steps/` — numbered step badges for lab instructions (1–50)
+- `emoji/steps/` — numbered step badges for lab instructions (1–100)
 
 ## Custom textbook badges
 
@@ -166,3 +166,53 @@ These two icons were drawn as badges for specific textbook sections. They live h
 | `emoji/steps/step-48.svg` | Numbered step badge for lab instructions (48) |
 | `emoji/steps/step-49.svg` | Numbered step badge for lab instructions (49) |
 | `emoji/steps/step-50.svg` | Numbered step badge for lab instructions (50) |
+| `emoji/steps/step-51.svg` | Numbered step badge for lab instructions (51) |
+| `emoji/steps/step-52.svg` | Numbered step badge for lab instructions (52) |
+| `emoji/steps/step-53.svg` | Numbered step badge for lab instructions (53) |
+| `emoji/steps/step-54.svg` | Numbered step badge for lab instructions (54) |
+| `emoji/steps/step-55.svg` | Numbered step badge for lab instructions (55) |
+| `emoji/steps/step-56.svg` | Numbered step badge for lab instructions (56) |
+| `emoji/steps/step-57.svg` | Numbered step badge for lab instructions (57) |
+| `emoji/steps/step-58.svg` | Numbered step badge for lab instructions (58) |
+| `emoji/steps/step-59.svg` | Numbered step badge for lab instructions (59) |
+| `emoji/steps/step-60.svg` | Numbered step badge for lab instructions (60) |
+| `emoji/steps/step-61.svg` | Numbered step badge for lab instructions (61) |
+| `emoji/steps/step-62.svg` | Numbered step badge for lab instructions (62) |
+| `emoji/steps/step-63.svg` | Numbered step badge for lab instructions (63) |
+| `emoji/steps/step-64.svg` | Numbered step badge for lab instructions (64) |
+| `emoji/steps/step-65.svg` | Numbered step badge for lab instructions (65) |
+| `emoji/steps/step-66.svg` | Numbered step badge for lab instructions (66) |
+| `emoji/steps/step-67.svg` | Numbered step badge for lab instructions (67) |
+| `emoji/steps/step-68.svg` | Numbered step badge for lab instructions (68) |
+| `emoji/steps/step-69.svg` | Numbered step badge for lab instructions (69) |
+| `emoji/steps/step-70.svg` | Numbered step badge for lab instructions (70) |
+| `emoji/steps/step-71.svg` | Numbered step badge for lab instructions (71) |
+| `emoji/steps/step-72.svg` | Numbered step badge for lab instructions (72) |
+| `emoji/steps/step-73.svg` | Numbered step badge for lab instructions (73) |
+| `emoji/steps/step-74.svg` | Numbered step badge for lab instructions (74) |
+| `emoji/steps/step-75.svg` | Numbered step badge for lab instructions (75) |
+| `emoji/steps/step-76.svg` | Numbered step badge for lab instructions (76) |
+| `emoji/steps/step-77.svg` | Numbered step badge for lab instructions (77) |
+| `emoji/steps/step-78.svg` | Numbered step badge for lab instructions (78) |
+| `emoji/steps/step-79.svg` | Numbered step badge for lab instructions (79) |
+| `emoji/steps/step-80.svg` | Numbered step badge for lab instructions (80) |
+| `emoji/steps/step-81.svg` | Numbered step badge for lab instructions (81) |
+| `emoji/steps/step-82.svg` | Numbered step badge for lab instructions (82) |
+| `emoji/steps/step-83.svg` | Numbered step badge for lab instructions (83) |
+| `emoji/steps/step-84.svg` | Numbered step badge for lab instructions (84) |
+| `emoji/steps/step-85.svg` | Numbered step badge for lab instructions (85) |
+| `emoji/steps/step-86.svg` | Numbered step badge for lab instructions (86) |
+| `emoji/steps/step-87.svg` | Numbered step badge for lab instructions (87) |
+| `emoji/steps/step-88.svg` | Numbered step badge for lab instructions (88) |
+| `emoji/steps/step-89.svg` | Numbered step badge for lab instructions (89) |
+| `emoji/steps/step-90.svg` | Numbered step badge for lab instructions (90) |
+| `emoji/steps/step-91.svg` | Numbered step badge for lab instructions (91) |
+| `emoji/steps/step-92.svg` | Numbered step badge for lab instructions (92) |
+| `emoji/steps/step-93.svg` | Numbered step badge for lab instructions (93) |
+| `emoji/steps/step-94.svg` | Numbered step badge for lab instructions (94) |
+| `emoji/steps/step-95.svg` | Numbered step badge for lab instructions (95) |
+| `emoji/steps/step-96.svg` | Numbered step badge for lab instructions (96) |
+| `emoji/steps/step-97.svg` | Numbered step badge for lab instructions (97) |
+| `emoji/steps/step-98.svg` | Numbered step badge for lab instructions (98) |
+| `emoji/steps/step-99.svg` | Numbered step badge for lab instructions (99) |
+| `emoji/steps/step-100.svg` | Numbered step badge for lab instructions (100) |
